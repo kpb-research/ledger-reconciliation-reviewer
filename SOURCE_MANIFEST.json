@@ -1,0 +1,127 @@
+{
+  "base": "7455b7036bb2b254ce746a38da1b90b0095647de",
+  "base_tree": "8e0f149cfccdc33c6bf809acdee9f846b1c84fd3",
+  "files": {
+    "README.md": {
+      "bytes": 9104,
+      "origin": "new",
+      "sha256": "65003861ce8a18c3444130dc3e10cb80aa2bbf6512134bd811e6b6f779d62c4e"
+    },
+    "cases/open.json": {
+      "bytes": 326,
+      "origin": "new",
+      "sha256": "63fc5044f1a3bec9c1dfcd496d2a5ae42ef3d7c2d1285f534a3c87f37c0e2ef5"
+    },
+    "cases/withdrawal.json": {
+      "bytes": 475,
+      "origin": "new",
+      "sha256": "c2bcfce2c9821d3284d32ff1cc264bebab44767d68e92e25650449ae76361d8b"
+    },
+    "controls.py": {
+      "bytes": 2784,
+      "origin": "new",
+      "sha256": "cdc6342292834a3b6d9129272130ce6f3c31dd9a126d6061fd8405d589b4400d"
+    },
+    "docs/contract.md": {
+      "bytes": 2314,
+      "origin": "new",
+      "sha256": "573ab0b0274b67a603918e2a0dd150b13e5814a25ebc90775b2b8c49b211a32c"
+    },
+    "docs/provenance.md": {
+      "bytes": 3493,
+      "origin": "new",
+      "sha256": "d6bea0c287c9fed25ba30217e77a16a1c279979917f391662a4e40c71a2817b7"
+    },
+    "docs/upstream.md": {
+      "bytes": 3024,
+      "origin": "upstream",
+      "sha256": "c8fe24cf2886bcc183b0dc801fff4536d18aacdd1293cc89d979fbe66ae5d157"
+    },
+    "form.pdf": {
+      "bytes": 4590,
+      "origin": "new",
+      "sha256": "b32bb1b4890d1b02ec9db14c99afd9795106e3ef18f9d1b37a98c2e95ddb24df"
+    },
+    "ledger.py": {
+      "bytes": 5327,
+      "origin": "new",
+      "sha256": "941e00510aae100736dc38186af50b1ba4e3637d2206924679ccd5753e3469f1"
+    },
+    "package.py": {
+      "bytes": 10531,
+      "origin": "new",
+      "sha256": "74461f3ce6f0744577823d23e38b23f579d95446158e86abb193ed55d26dff7a"
+    },
+    "replay.py": {
+      "bytes": 4092,
+      "origin": "new",
+      "sha256": "072827d50b5d3b4b16ec8981335aeea000172ce71a3e55bec67cb47c4a4007ee"
+    },
+    "reviewer.py": {
+      "bytes": 5983,
+      "origin": "new",
+      "sha256": "85eaa78a00c0b90a2545db8d9497e0563e7d554a9a3fab731d4ef009f5046030"
+    },
+    "saved/pin.txt": {
+      "bytes": 65,
+      "origin": "new",
+      "sha256": "30a1c83536b1b0706cfeed193e13581daa21bd5acacb3667783e9d7f1637033b"
+    },
+    "saved/replay.json": {
+      "bytes": 3236,
+      "origin": "new",
+      "sha256": "688a9e7079f095e303814d27ff6d4b3ad6087b718ff53a6cabd8a895e04981c1"
+    },
+    "saved/review.zip": {
+      "bytes": 132829,
+      "origin": "new",
+      "sha256": "f7015054d5bc2d85c723249cb0848ad5e5dae9655f642c1fd370cf4f51e4608d"
+    },
+    "test_reviewer.py": {
+      "bytes": 10446,
+      "origin": "new",
+      "sha256": "275a6d500432e084e450ca7897a90e69cc133d0ff1618cc6f4aa2e84387caf8d"
+    },
+    "test_verify.py": {
+      "bytes": 13495,
+      "origin": "upstream",
+      "sha256": "07ab8cca3bca47716f4d8971a0b7d87f4b9bcb4355092daadd9d383def940506"
+    },
+    "tools/browser_check.py": {
+      "bytes": 6788,
+      "origin": "new",
+      "sha256": "13a18277f53948cfe6f059915c6bda2d0e8074e9979dc9b494d1c8ce6d0f7a76"
+    },
+    "tools/form.py": {
+      "bytes": 1860,
+      "origin": "new",
+      "sha256": "90dd5c200020e81b701dfec37ace01b1a8a8a7c4be4cc8629e149f7d1628317f"
+    },
+    "tools/release.py": {
+      "bytes": 6185,
+      "origin": "new",
+      "sha256": "1d4c4fb8e9f29aa0ad5e6d8d2c75a51e3ce658f56c0112054e6e19831bced6e3"
+    },
+    "verify.py": {
+      "bytes": 22651,
+      "origin": "upstream",
+      "sha256": "72bbd536cd911fa4a0f10a8e609b914652336ec9ed34374d421d8f075a8513d6"
+    },
+    "web/app.js": {
+      "bytes": 10323,
+      "origin": "new",
+      "sha256": "a98f7d43049adec5bf30fae7cabf154ac94018e8d55ca1ea6f832468385c4a33"
+    },
+    "web/index.html": {
+      "bytes": 4423,
+      "origin": "new",
+      "sha256": "1ab53835a36ea6f209dcde9f87c34bf590cbca74da527ac2e8587e4b54357279"
+    },
+    "web/style.css": {
+      "bytes": 6925,
+      "origin": "new",
+      "sha256": "bb48bca88aadc61be7194e7c16ba48b802ae9f0602a2c8bede2bcb7d409497c8"
+    }
+  },
+  "scope": "Payload only. This generated inventory excludes itself."
+}

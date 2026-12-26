@@ -1,0 +1,155 @@
+%PDF-1.3
+%“Œ‹ž ReportLab Generated PDF document (opensource)
+1 0 obj
+<<
+/F1 2 0 R /F2 3 0 R /F3 4 0 R /F4 5 0 R
+>>
+endobj
+2 0 obj
+<<
+/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
+>>
+endobj
+3 0 obj
+<<
+/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
+>>
+endobj
+4 0 obj
+<<
+/BaseFont /Courier-Bold /Encoding /WinAnsiEncoding /Name /F3 /Subtype /Type1 /Type /Font
+>>
+endobj
+5 0 obj
+<<
+/BaseFont /Courier /Encoding /WinAnsiEncoding /Name /F4 /Subtype /Type1 /Type /Font
+>>
+endobj
+6 0 obj
+<<
+/Contents 10 0 R /MediaBox [ 0 0 612 792 ] /Parent 9 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 /Trans <<
+
+>> 
+  /Type /Page
+>>
+endobj
+7 0 obj
+<<
+/PageMode /UseNone /Pages 9 0 R /Type /Catalog
+>>
+endobj
+8 0 obj
+<<
+/Author (Synthetic example) /CreationDate (D:20000101000000+00'00') /Creator (Review example) /Keywords () /ModDate (D:20000101000000+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+  /Subject (unspecified) /Title (Fictional USD | evidence form) /Trapped /False
+>>
+endobj
+9 0 obj
+<<
+/Count 1 /Kids [ 6 0 R ] /Type /Pages
+>>
+endobj
+10 0 obj
+<<
+/Length 2933
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+.06 .16 .21 rg
+n 0 650 612 142 re f*
+.55 .88 .79 rg
+BT /F2 11 Tf 13.2 TL ET
+BT 1 0 0 1 44 744 Tm (SYNTHETIC    /    USD                                      SAVED SOURCE     01   /   01) Tj T* ET
+1 1 1 rg
+BT /F2 26 Tf 31.2 TL ET
+BT 1 0 0 1 44 700 Tm (Closed trades and cash) Tj T* ET
+BT /F1 11 Tf 13.2 TL ET
+BT 1 0 0 1 44 674 Tm (Fictional exercise only. All trades close before the observed cash movement.) Tj T* ET
+.06 .16 .21 rg
+BT /F2 10 Tf 12 TL ET
+BT 1 0 0 1 44 613 Tm (LOCATOR) Tj T* ET
+BT 1 0 0 1 128 613 Tm (OBSERVATION    /    T0 THROUGH T8) Tj T* ET
+.76 .81 .83 RG
+n 44 596 m 568 596 l S
+BT /F3 11 Tf 13.2 TL ET
+BT 1 0 0 1 44 567 Tm (p1:L1) Tj T* ET
+BT /F4 11 Tf 13.2 TL ET
+BT 1 0 0 1 128 567 Tm (SLOT_1__________________________________________________________) Tj T* ET
+n 44 549 m 568 549 l S
+BT /F3 11 Tf 13.2 TL ET
+BT 1 0 0 1 44 520 Tm (p1:L2) Tj T* ET
+BT /F4 11 Tf 13.2 TL ET
+BT 1 0 0 1 128 520 Tm (SLOT_2__________________________________________________________) Tj T* ET
+n 44 502 m 568 502 l S
+BT /F3 11 Tf 13.2 TL ET
+BT 1 0 0 1 44 473 Tm (p1:L3) Tj T* ET
+BT /F4 11 Tf 13.2 TL ET
+BT 1 0 0 1 128 473 Tm (SLOT_3__________________________________________________________) Tj T* ET
+n 44 455 m 568 455 l S
+BT /F3 11 Tf 13.2 TL ET
+BT 1 0 0 1 44 426 Tm (p1:L4) Tj T* ET
+BT /F4 11 Tf 13.2 TL ET
+BT 1 0 0 1 128 426 Tm (SLOT_4__________________________________________________________) Tj T* ET
+n 44 408 m 568 408 l S
+BT /F3 11 Tf 13.2 TL ET
+BT 1 0 0 1 44 379 Tm (p1:L5) Tj T* ET
+BT /F4 11 Tf 13.2 TL ET
+BT 1 0 0 1 128 379 Tm (SLOT_5__________________________________________________________) Tj T* ET
+n 44 361 m 568 361 l S
+BT /F3 11 Tf 13.2 TL ET
+BT 1 0 0 1 44 332 Tm (p1:L6) Tj T* ET
+BT /F4 11 Tf 13.2 TL ET
+BT 1 0 0 1 128 332 Tm (SLOT_6__________________________________________________________) Tj T* ET
+n 44 314 m 568 314 l S
+BT /F3 11 Tf 13.2 TL ET
+BT 1 0 0 1 44 285 Tm (p1:L7) Tj T* ET
+BT /F4 11 Tf 13.2 TL ET
+BT 1 0 0 1 128 285 Tm (SLOT_7__________________________________________________________) Tj T* ET
+n 44 267 m 568 267 l S
+BT /F3 11 Tf 13.2 TL ET
+BT 1 0 0 1 44 238 Tm (p1:L8) Tj T* ET
+BT /F4 11 Tf 13.2 TL ET
+BT 1 0 0 1 128 238 Tm (SLOT_8__________________________________________________________) Tj T* ET
+n 44 220 m 568 220 l S
+BT /F3 11 Tf 13.2 TL ET
+BT 1 0 0 1 44 191 Tm (p1:L9) Tj T* ET
+BT /F4 11 Tf 13.2 TL ET
+BT 1 0 0 1 128 191 Tm (SLOT_9__________________________________________________________) Tj T* ET
+n 44 169 m 568 169 l S
+BT /F2 11 Tf 13.2 TL ET
+BT 1 0 0 1 44 132 Tm (Reading this sheet) Tj T* ET
+BT /F1 11 Tf 13.2 TL ET
+BT 1 0 0 1 44 109 Tm (Each pair is one long round trip. There are no costs or open positions.) Tj T* ET
+BT 1 0 0 1 44 89 Tm (Cash is a separate observation. An unclassified amount cannot explain a balance.) Tj T* ET
+BT 1 0 0 1 44 69 Tm (The verifier links these bytes to a saved report. It does not interpret this page.) Tj T* ET
+ 
+endstream
+endobj
+xref
+0 11
+0000000000 65535 f 
+0000000061 00000 n 
+0000000122 00000 n 
+0000000229 00000 n 
+0000000341 00000 n 
+0000000451 00000 n 
+0000000556 00000 n 
+0000000750 00000 n 
+0000000818 00000 n 
+0000001113 00000 n 
+0000001172 00000 n 
+trailer
+<<
+/ID 
+[<2299d94ced81d10c2c200797e78d5390><2299d94ced81d10c2c200797e78d5390>]
+% ReportLab generated PDF document -- digest (opensource)
+
+/Info 8 0 R
+/Root 7 0 R
+/Size 11
+>>
+startxref
+4157
+%%EOF
