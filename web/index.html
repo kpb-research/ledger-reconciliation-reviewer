@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ledger review · Fictional USD</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/style.css">
+<script defer src="/app.js"></script>
+</head>
+<body>
+<header><div class="wrap mast">
+<div class="brand"><svg aria-hidden="true" width="27" height="27" viewBox="0 0 27 27" fill="none"><path d="M1 3h25M1 10h15M1 17h15M1 24h25" stroke="currentColor" stroke-width="3"/><path d="M22 9v9" stroke="#16866e" stroke-width="5"/></svg>Ledger review</div>
+<div class="nav"><a href="#evidence">Evidence</a><a href="#checks">Controls</a></div>
+<div class="local">Local only</div>
+</div></header>
+<main class="wrap">
+<div class="heading"><div><span class="eyebrow">Synthetic exercise &nbsp; / &nbsp; USD</span>
+<h1>What moved the balance?</h1></div><p>Compare the same trades under different cash records. Select a case or edit the numbers below.</p></div>
+<nav id="scenarios" aria-label="Review scenarios">
+<button data-key="withdrawal">Withdrawal</button><button data-key="unclassified">Unclassified cash</button>
+<button data-key="missing">Missing opening</button><button data-key="open">No cash flow</button>
+<button data-key="gap">Unexplained gap</button><button data-key="no-loss">Zero losses</button>
+</nav>
+<p id="notice" role="status">Opening the saved package…</p>
+<section aria-live="polite" id="summary" class="result" aria-label="Balance equation" hidden>
+<div class="strip"><span id="basis"></span><a href="#evidence" id="jump">View evidence ↓</a></div>
+<div id="equation"></div>
+<div class="interpret"><strong id="status"></strong><span id="why"></span></div>
+</section>
+<div class="columns">
+<form class="panel" id="editor" autocomplete="off">
+<div class="row"><h2>Fictional ledger</h2><button id="reset" type="button" class="link">Reset case</button></div>
+<div class="fields">
+<label>Opening balance<input id="opening" inputmode="decimal" placeholder="Unknown" maxlength="12"></label>
+<label>Closing balance<input id="closing" inputmode="decimal" maxlength="12" required></label>
+<label>Cash posting · W1<input id="movement" inputmode="text" placeholder="None" maxlength="12"></label>
+<label>Flow coverage<select id="coverage"><option value="complete">Complete</option><option value="partial">Incomplete</option></select></label>
+</div>
+<p class="hint">Use two decimals. Enter a negative posting or leave it blank for none. A blank opening means unknown.</p>
+<div class="group"><span>Trade</span><span>Units</span><span>Entry</span><span>Exit</span></div>
+<div id="trades"></div>
+<p class="hint">Three long round trips. Zero costs. No leverage. Use fictional values only.</p>
+<button class="primary" id="run" type="submit">Recalculate &amp; replay <span aria-hidden="true">→</span></button>
+</form>
+<section class="panel result" id="comparison" hidden>
+<div class="row"><h2>Against the saved withdrawal</h2></div>
+<p id="delta"></p>
+<table><thead><tr><th>Measure</th><th>Saved</th><th>Current</th></tr></thead><tbody id="numbers"></tbody></table>
+<p class="hint">Trading return divides full-period P&amp;L by positive opening equity. Profit factor divides winning P&amp;L by absolute losses. A zero denominator leaves PF unknown.</p>
+<a id="see" href="#evidence">Trace the evidence ↓</a>
+</section>
+</div>
+<section class="panel result" id="evidence" hidden>
+<div class="row"><h2>Evidence and replay</h2><strong id="origin" class="tag"></strong></div>
+<p id="scope"></p><div id="links"></div>
+<div id="proof">
+<div class="evidenceGrid"><div><h3>Source rows</h3><div id="lines"></div></div>
+<div><h3>Saved selections</h3><div id="revisions"></div>
+<p class="hint">R1 covers all closes. Where available, R2 selects F1 through T2. The balance calculation always spans T0 through T8.</p>
+<div id="hashes"></div></div></div>
+</div>
+<div id="details"></div>
+</section>
+<section class="panel" id="checks">
+<div class="row"><h2>Refusal controls</h2><button type="button" id="test">Run controls</button></div>
+<p>Run nine deliberate faults and a valid zero-loss case on the saved example. The original files stay unchanged.</p>
+<div id="controlState" role="status"></div><div id="checklist"></div>
+</section>
+<footer>Independent reviewer edition · Fictional records only. No broker ingestion, live connection or performance assessment.</footer>
+</main>
+</body></html>

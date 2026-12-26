@@ -1,0 +1,12 @@
+{
+  "currency": "USD",
+  "opening": "4000.00",
+  "closing": "4080.00",
+  "coverage": "complete",
+  "flows": [],
+  "fills": [
+    {"id": "F1", "units": 12, "entry": "42.00", "exit": "50.00"},
+    {"id": "F2", "units": 8, "entry": "34.00", "exit": "29.00"},
+    {"id": "F3", "units": 6, "entry": "51.00", "exit": "55.00"}
+  ]
+}
