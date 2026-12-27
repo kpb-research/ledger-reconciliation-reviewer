@@ -1,0 +1,45 @@
+name: Public reproducibility
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  synthetic-replay:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 5
+    steps:
+      - name: Check out public source
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Verify Python runtime
+        run: |
+          python3 --version
+          python3 -c 'import sys; assert sys.version_info >= (3, 10)'
+      - name: Run original verifier and ledger tests
+        run: |
+          python3 -ISB test_verify.py
+          python3 -ISB test_reviewer.py
+      - name: Replay and exercise refusal controls
+        run: |
+          python3 -ISB verify.py saved/review.zip --sha256 "$(cat saved/pin.txt)"
+          python3 -ISB reviewer.py replay | cmp - saved/replay.json
+          python3 -ISB reviewer.py controls
+      - name: Rebuild and verify the exact release
+        run: |
+          scratch="$(mktemp -d)"
+          python3 -ISB reviewer.py build cases/withdrawal.json "$scratch/rebuilt"
+          cmp "$scratch/rebuilt/review.zip" saved/review.zip
+          python3 -ISB tools/release.py "$scratch/release-a"
+          python3 -ISB tools/release.py "$scratch/release-b"
+          cmp SOURCE_MANIFEST.json "$scratch/release-a/SOURCE_MANIFEST.json"
+          cmp "$scratch/release-a/ledger-review.zip" "$scratch/release-b/ledger-review.zip"
+          (cd "$scratch/release-a" && sha256sum -c SHA256SUMS)
+          python3 -ISB tools/release.py --check "$scratch/release-a/ledger-review.zip"
+          git diff --exit-code
