@@ -1,0 +1,120 @@
+{
+  "conventions": "Signed USD cash impacts. Commission and fee debits are negative. Swap credits positive, debits negative. Commission, fees and swap are incremental to execution prices. USD 1 per price point per unit. Positions start and end flat. One unique position ID is one economic round trip. No other cash events, tax, interest, FX or mark-to-market items. No periodic equity series.",
+  "currency": "USD",
+  "end_utc": "2025-02-01T23:59:59Z",
+  "external_movements": [
+    {
+      "amount": "200",
+      "classification": "deposit",
+      "id": "funding",
+      "utc": "2025-02-01T11:30:00Z"
+    },
+    {
+      "amount": "-175",
+      "classification": "withdrawal",
+      "id": "payout",
+      "utc": "2025-02-01T12:07:30Z"
+    }
+  ],
+  "fills": [
+    {
+      "commission": "-1",
+      "fee": "0",
+      "id": "f1",
+      "position": "Pine",
+      "price": "10",
+      "side": "BUY",
+      "swap": "0",
+      "symbol": "AX",
+      "units": 3,
+      "utc": "2025-02-01T12:01:00Z"
+    },
+    {
+      "commission": "-1",
+      "fee": "0",
+      "id": "f2",
+      "position": "Pine",
+      "price": "12",
+      "side": "BUY",
+      "swap": "0",
+      "symbol": "AX",
+      "units": 2,
+      "utc": "2025-02-01T12:02:00Z"
+    },
+    {
+      "commission": "0",
+      "fee": "0",
+      "id": "f3",
+      "position": "Spruce",
+      "price": "2",
+      "side": "BUY",
+      "swap": "0",
+      "symbol": "AX",
+      "units": 1,
+      "utc": "2025-02-01T12:03:00Z"
+    },
+    {
+      "commission": "0",
+      "fee": "0",
+      "id": "f4",
+      "position": "Elm",
+      "price": "30",
+      "side": "SELL",
+      "swap": "0",
+      "symbol": "GL",
+      "units": 2,
+      "utc": "2025-02-01T12:04:00Z"
+    },
+    {
+      "commission": "0",
+      "fee": "0",
+      "id": "f5",
+      "position": "Spruce",
+      "price": "2",
+      "side": "SELL",
+      "swap": "0",
+      "symbol": "AX",
+      "units": 1,
+      "utc": "2025-02-01T12:05:00Z"
+    },
+    {
+      "commission": "0",
+      "fee": "-0.20",
+      "id": "f6",
+      "position": "Elm",
+      "price": "32",
+      "side": "BUY",
+      "swap": "0.20",
+      "symbol": "GL",
+      "units": 2,
+      "utc": "2025-02-01T12:06:00Z"
+    },
+    {
+      "commission": "-1",
+      "fee": "0",
+      "id": "f8",
+      "position": "Pine",
+      "price": "14",
+      "side": "SELL",
+      "swap": "0",
+      "symbol": "AX",
+      "units": 4,
+      "utc": "2025-02-01T12:08:00Z"
+    },
+    {
+      "commission": "0",
+      "fee": "0",
+      "id": "f9",
+      "position": "Pine",
+      "price": "13",
+      "side": "SELL",
+      "swap": "0",
+      "symbol": "AX",
+      "units": 1,
+      "utc": "2025-02-01T12:09:00Z"
+    }
+  ],
+  "opening": "2500",
+  "start_utc": "2025-02-01T00:00:00Z",
+  "statement_close": "2533"
+}
