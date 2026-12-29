@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KPB Quant Tear Sheet</title>
+<link rel="stylesheet" href="/style.css">
+<script defer src="/app.js"></script>
+</head>
+<body>
+<header><div class="wrap">
+  <div class="mast"><h1>KPB Quant Tear Sheet</h1><span>Fictional data &nbsp; / &nbsp; Offline</span></div>
+  <p>Reconcile fills or examine a separate daily equity series. All amounts are in USD.</p>
+</div></header>
+<main class="wrap">
+  <section aria-label="Input" class="paper controls">
+    <div class="bar">
+      <label>Load an example
+        <select id="sample">
+          <option value="statement">Fill ledger · statement</option>
+          <option value="review">Fill ledger · closing discrepancy</option>
+          <option value="overlap">Fill ledger · overlapping positions</option>
+          <option value="equity">Daily equity · separate account</option>
+          <option value="" hidden>Edited or reopened data</option>
+        </select>
+      </label>
+      <button id="reload">Reset example</button>
+      <button id="open">Open JSON…</button><input id="file" type="file" accept=".json,application/json" hidden>
+      <button class="primary" id="run">Recalculate</button>
+    </div>
+    <div id="quick"></div>
+    <details id="editor">
+      <summary>Edit the underlying JSON</summary>
+      <p>Use fictional evidence only. Change any supported field, then recalculate. Reopen a downloaded JSON file to verify the saved result and edit its input.</p>
+      <textarea id="input" spellcheck="false" aria-label="Evidence JSON"></textarea>
+    </details>
+  </section>
+  <p role="status" id="message">Loading the first example…</p>
+  <article id="result" hidden>
+    <div class="paper">
+      <div class="bar">
+        <h2 id="verdict"></h2>
+        <button id="json">Save JSON</button>
+        <button id="report">Save report</button>
+      </div>
+      <p id="summary"></p>
+      <div id="highlights"></div>
+      <figure><figcaption id="caption"></figcaption><div id="chart"></div></figure>
+      <p id="basis"></p>
+      <label class="jump">Jump to results or evidence
+        <select id="jump"></select>
+      </label>
+    </div>
+    <div id="tables"></div>
+    <h2 class="section">Evidence details</h2>
+    <p>Check each table for its scope. Swipe or scroll within a wide table to see all columns.</p>
+    <div id="records"></div>
+    <p class="digest">Input SHA-256 <code id="hash"></code></p>
+  </article>
+</main>
+<footer class="wrap">This fictional supplement is separate from the three-pair ledger reviewer. No verified performance or investment advice. Changes stay in this tab until you save a copy.</footer>
+</body>
+</html>

@@ -1,0 +1,76 @@
+:root {font:16px/1.5 system-ui,sans-serif;color:#192f34;background:#eef2ef;--ink:#143d3e;--teal:#0b6461;--edge:#d3dfda;--muted:#4d6464;--amber:#984222}
+* {box-sizing:border-box}
+body,figure,h1,h2,p {margin:0}
+.wrap {width:min(1160px,95%);margin:auto}
+header {color:white;background:var(--ink);padding:24px 0 30px}
+.mast,.bar,#quick,.inputs {display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.mast {justify-content:space-between}
+.mast span {font-size:.84rem;letter-spacing:.05em}
+h1,h2 {font-weight:610;letter-spacing:-.025em;line-height:1.3}
+h1 {font-size:clamp(1.65rem,4vw,2.05rem)}
+h2 {font-size:1.35rem;margin-right:auto}
+p {margin-top:8px}
+header p {color:#d5e9e1}
+button,select,input,textarea {font:inherit;padding:8px 12px;border:1px solid #a6bbb3;border-radius:6px;background:white;color:inherit;max-width:100%}
+button,.bar select,summary {cursor:pointer}
+button,select,input {min-height:43px}
+button {color:var(--teal);font-weight:600}
+button:hover {background:#e3f4ed}
+button.primary {margin-left:auto;background:var(--teal);color:white;border-color:var(--teal)}
+button.primary:hover {background:#104947}
+button:disabled {opacity:.5;cursor:wait}
+:focus-visible {outline:3px solid #c47416;outline-offset:3px}
+label {display:flex;flex-direction:column;gap:4px;font-size:.85rem;color:var(--muted);font-weight:550;max-width:100%}
+input,select {color:var(--ink);font-size:.95rem;font-weight:450}
+input[type=text] {width:152px;font-variant-numeric:tabular-nums}
+label.check {flex-direction:row;align-items:center;font-size:.95rem}
+.check input {min-height:0;width:18px;height:18px}
+.bar {align-items:end}
+.paper,details.detail {border-radius:10px;background:#fff;border:1px solid var(--edge);padding:20px 24px;margin-top:16px}
+#quick:not(:empty) {border-top:1px solid var(--edge);padding-top:14px;margin-top:16px;align-items:end}
+#quick p {flex-basis:100%;margin:0}
+#editor {margin-top:14px}
+textarea {display:block;width:100%;height:19rem;margin-top:10px;font:14px/1.5 ui-monospace,monospace;resize:vertical}
+summary {color:var(--teal);font-weight:600}
+#message:not(:empty) {padding:10px 14px;border-left:4px solid var(--amber);background:#f9eee3}
+#message:empty {margin:0}
+#verdict {color:var(--teal);align-self:center}
+#verdict[data-state=unresolved],#verdict[data-state=blocked] {color:var(--amber)}
+#highlights {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:20px 0}
+.stat {border-top:1px solid var(--edge);padding-top:10px;overflow-wrap:anywhere}
+strong {display:block;font-size:clamp(1.15rem,2.4vw,1.7rem);font-weight:550;letter-spacing:-.025em}
+.stat,figcaption,#basis,#quick p,.digest,footer,small {font-size:.87rem;color:var(--muted)}
+strong,figcaption {color:var(--ink)}
+figcaption {font-weight:550}
+svg {display:block;width:100%;height:114px}
+.section {margin-top:26px}
+.scroller {overflow:auto;max-width:100%;margin-top:12px}
+.detail .scroller {max-height:430px}
+table {border-collapse:separate;border-spacing:0;width:100%;font-size:.9rem}
+td,th {text-align:left;padding:10px 8px;border-bottom:1px solid #e1e8e4;vertical-align:top}
+th {font-weight:600;background:#f0f5f2;color:var(--ink);position:sticky;top:0}
+.metrics td:first-child {width:23%;font-weight:550}
+.metrics td:nth-child(2) {width:24%;min-width:180px}
+.metrics td:last-child {overflow-wrap:anywhere;min-width:220px}
+small {display:block;overflow-wrap:anywhere}
+td[data-state=blocked],td[data-state=inapplicable] {color:var(--amber)}
+.detail table {white-space:nowrap}
+td,strong,small {font-variant-numeric:tabular-nums}
+.digest {margin-top:18px;overflow-wrap:anywhere}
+footer {padding:24px 0 36px}
+@media(max-width:760px){
+  .paper,details.detail {padding:15px}
+  #highlights {grid-template-columns:repeat(2,minmax(0,1fr))}
+  h2 {width:100%}
+  button.primary {margin-left:0}
+  .bar label,.bar select {width:100%}
+  .metrics thead {display:none}
+  .metrics tr {display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px;border-top:1px solid var(--edge);padding:10px 0}
+  .metrics td,.metrics td:first-child,.metrics td:nth-child(2),.metrics td:last-child {border:0;padding:0;width:auto;min-width:0;overflow-wrap:anywhere}
+  .metrics td:first-child,.metrics td:last-child {grid-column:1/-1}
+  .metrics td:last-child {font-size:.85rem;color:var(--muted)}
+}
+
+#assumptions {flex-basis:100%}
+#assumptions .bar {align-items:center;margin:12px 0}
+.jump {width:fit-content;margin-top:14px}

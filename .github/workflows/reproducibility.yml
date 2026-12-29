@@ -43,3 +43,18 @@ jobs:
           (cd "$scratch/release-a" && sha256sum -c SHA256SUMS)
           python3 -ISB tools/release.py --check "$scratch/release-a/ledger-review.zip"
           git diff --exit-code
+
+  fictional-tear-sheet:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Check out supplement source
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Verify the fictional tear sheet separately
+        working-directory: tear_sheet
+        run: |
+          python3 -B -c 'import sys; assert sys.version_info >= (3, 12)'
+          python3 -B -m unittest discover -v
+          git diff --exit-code -- .
